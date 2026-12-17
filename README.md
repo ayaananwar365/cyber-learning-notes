@@ -17,3 +17,23 @@ Learning cyber security from scratch, starting December 2026. Logging what I lea
 - Roles that interest me: DevSecOps, Ai Security, Red Team (penetration testing). The careers quiz I completed said I am the red team.
 - Jobs to develop towards: SOC analyst, IT support, Junior cloud/DevOps.
 - One thing that surprised me: the amount of jobs available in cyber security. 
+
+## 16 Dec 2026 - TryHackMe: Search Skills (Cyber Security 101)
+- What I learned: Shodan finds internet-connected devices, VirusTotal
+  checks files against many antivirus engines, and CVE databases list
+  known software flaws.
+- What confused me: What a CVE ID is. It's an ID for one known flaw in
+  a piece of software (like a car recall number), not something per
+  website. Format: CVE-YEAR-NUMBER, e.g. CVE-2024-21413 (Outlook).
+- One thing to remember: Knowing where to look is a core skill.
+
+## 17 Dec 2026 - Python day 1 (Automate the Boring Stuff, chapter 1)
+- What I did: Installed VS Code and wrote my first program (hello.py),
+  which asks for a name and age.
+- What I learned: Values and operators make expressions, which
+  evaluate to one value. = stores a value in a variable; == compares.
+  input() always gives text, so use int() before doing maths with it.
+- What confused me: Running the file from the wrong folder ("No such
+  file or directory"). Fixed by using VS Code's own terminal.
+- Practice questions: 8.5/10. Missed that bacon + 1 doesn't change
+  bacon, because only = stores.
